@@ -1,0 +1,16 @@
+[package]
+name = "sql-proxy-service"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+axum = { version = "0.7", features = ["json"] }
+sqlx = { version = "0.7", features = ["runtime-tokio", "mysql", "json"] }
+sqlparser = "0.45"
+serde ={ version = "1", features = ["derive"] }
+serde_json = "1"
+tracing = "0.1"
+tracing-subscriber = {version = "0.3", features = ["env-filter"] }
+chrono = {version = "0.4", features = ["serde"] }
+dotenvy = "0.15"
